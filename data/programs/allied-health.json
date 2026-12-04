@@ -1,0 +1,45 @@
+{
+  "id": "HSAHBS",
+  "name": "Health Sciences - Allied Health, Bachelor of Science",
+  "shortName": "Allied Health BS",
+  "catalogYear": "2026-2027",
+  "catalogUrl": "https://catalog.nau.edu/Catalog/details?plan=HSAHBS&catalogYear=2627",
+  "progressionPlanUrl": "https://catalog.nau.edu/ProgressionPlans/view.jsp?inst=NAU00&cat=2627&type=4YR&plan=HSAHBS&sub=%20",
+  "totalUnits": 120,
+  "majorUnitsText": "30 at NAU (degree completion plan)",
+  "gradeRule": "Grade of C or better in each Health Sciences Core course.",
+  "requirements": [
+    {
+      "id": "ah-core",
+      "type": "all",
+      "title": "Health Sciences Core",
+      "courses": ["HS 300", "HS 320", "HS 404", "HS 410", "FW 321", "HS 390W", "HS 460C"]
+    },
+    {
+      "id": "upper-elective",
+      "type": "chooseUnitsFilter",
+      "title": "Any other HS or FW courses at the 300 level or higher (9 units)",
+      "units": 9,
+      "filter": { "subjects": ["HS", "FW"], "minNumber": 300 },
+      "allowAdvisorCourses": true,
+      "placeholderLabel": "HS or FW course, 300 level or higher"
+    },
+    {
+      "id": "prereq-only",
+      "type": "prereqOnly",
+      "title": "Required as prerequisites (not counted in the major)",
+      "courses": ["HS 205", "PSY 101"],
+      "note": "The catalog says HS 205 and PSY 101 are requisites for other courses required in this degree. You may transfer in an equivalent, or count them as general electives if taken at NAU."
+    }
+  ],
+  "electiveLists": {},
+  "planSlots": { "Additional HS or FW coursework at 300-level or higher": ["upper-elective"] },
+  "planAliases": {},
+  "notes": [
+    "This is a degree completion plan: it requires an associate degree in a health science discipline from a regionally accredited institution (up to 90 transfer units). Your emphasis comes from that associate degree, so this tool lists only the NAU courses.",
+    "Additional admission requirements apply to this degree.",
+    "Before HS 460C you must have completed your associate degree, hold a current state or national license in the same field, and have a cumulative GPA of 2.5 or higher.",
+    "The progression plan schedules HS 200 and calls it a prerequisite for FW 321, HS 300 and HS 390W. The current catalog does not support that: FW 321 and HS 300 are open to Allied Health BS students, and HS 390W requires HS 205. The plan never schedules HS 205, which HS 390W, HS 404 and HS 410 require. Raise this with your advisor.",
+    "HS 404 also requires STA 270 or PSY 230 (PSY 230 requires PSY 101). The progression plan does not schedule either."
+  ]
+}

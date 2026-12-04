@@ -1,0 +1,25 @@
+{
+  "catalogYear": "2627",
+  "term": "1267",
+  "note": "Course codes this tool tracks. 'degree' = courses named in one of the four degrees' requirements (the original 139-course source table). 'supporting' = courses named in a requisite that the degrees do not list, fetched so they can be planned or checked off.",
+  "degree": [
+    "AHB 350", "AHB 375", "AIS 450", "ANT 230", "ANT 280", "ANT 480", "AT 200", "AT 520", "AT 530", "AT 535",
+    "BIO 181", "BIO 181L", "BIO 192", "BIO 201", "BIO 201L", "BIO 202", "BIO 202L", "BIO 205", "BIO 205L", "BIO 334", "BIO 338",
+    "CCJ 310", "CCJ 395", "CHM 130", "CHM 151", "CHM 230", "CHM 235", "CHM 360", "CST 323", "CST 475", "CST 477",
+    "DIS 201", "DIS 309", "DIS 410", "EMGT 302", "EMGT 340", "EMGT 410", "EMGT 440", "ENV 181", "ENV 415", "ES 260",
+    "FW 275", "FW 299", "FW 306", "FW 321", "FW 325", "FW 330", "FW 360W", "FW 380", "FW 399", "FW 405", "FW 408", "FW 420C", "FW 430",
+    "GSP 414", "GSP 415", "GSP 470", "HA 240", "HA 243",
+    "HS 200", "HS 205", "HS 250", "HS 300", "HS 305", "HS 306", "HS 311", "HS 313", "HS 317", "HS 320", "HS 390W", "HS 403C", "HS 404", "HS 408", "HS 410", "HS 417", "HS 460C", "HS 485", "HS 497",
+    "JUS 338", "JUS 414", "LEA 303", "MAT 125",
+    "NTS 135", "NTS 159", "NTS 250", "NTS 325W", "NTS 335", "NTS 355", "NTS 356", "NTS 407", "NTS 408", "NTS 415", "NTS 417", "NTS 425", "NTS 435", "NTS 445", "NTS 456C", "NTS 459",
+    "PADM 301", "PADM 410", "PE 210", "PE 315", "PE 495C", "PHI 331", "PHI 332", "PHY 111", "PHY 111L", "POS 344", "PRM 216", "PRM 358",
+    "PSY 101", "PSY 215", "PSY 227", "PSY 230", "PSY 240", "PSY 250", "PSY 255", "PSY 260", "PSY 290",
+    "REL 361", "SOC 315", "SOC 316", "SOC 318", "SOC 320", "SOC 333", "SOC 360", "SOC 415", "SOC 417",
+    "STA 270", "STA 371", "SUS 320", "SUS 330", "SUS 485", "SW 401",
+    "WGS 250", "WGS 260", "WGS 301", "WGS 325", "WGS 340"
+  ],
+  "supporting": [
+    "FW 343", "CHM 151L", "CHM 152", "MAT 100", "MAT 108", "MAT 110", "MAT 114", "HA 100", "PRM 220", "PRM 350", "STA 275"
+  ],
+  "programs": ["HPBSX", "HSNUFBS", "HSFITWBS", "HSAHBS"]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "HSFITWBS",
+  "name": "Health Sciences - Fitness Wellness, Bachelor of Science",
+  "shortName": "Fitness Wellness BS",
+  "catalogYear": "2026-2027",
+  "catalogUrl": "https://catalog.nau.edu/Catalog/details?plan=HSFITWBS&catalogYear=2627",
+  "progressionPlanUrl": "https://catalog.nau.edu/ProgressionPlans/view.jsp?inst=NAU00&cat=2627&type=4YR&plan=HSFITWBS&sub=%20",
+  "totalUnits": 120,
+  "majorUnitsText": "71 (94 in the accelerated BS/MS Athletic Training pathway)",
+  "gradeRule": "Grade of C or better in each major course; major GPA of at least 2.0.",
+  "requirements": [
+    {
+      "id": "hs-foundations",
+      "type": "all",
+      "title": "Health Sciences Foundations Core",
+      "courses": ["BIO 181", "BIO 201", "BIO 201L", "BIO 202", "BIO 202L", "BIO 338", "HS 200", "FW 360W", "NTS 135", "NTS 425"]
+    },
+    {
+      "id": "fw-core",
+      "type": "all",
+      "title": "Fitness Wellness Common Core",
+      "courses": ["BIO 192", "FW 275", "FW 321", "FW 325", "FW 330", "FW 380", "FW 405", "FW 306", "FW 430", "FW 420C", "FW 408", "PSY 101"],
+      "unitsOverride": { "FW 408": 9 }
+    },
+    {
+      "id": "fw-elective",
+      "type": "chooseUnits",
+      "title": "Fitness Wellness elective (3 units)",
+      "units": 3,
+      "from": ["AT 200", "DIS 201", "ES 260", "FW 299", "FW 399", "HS 485", "HS 497", "NTS 355", "PE 210", "PE 315", "PSY 215", "PSY 227", "PSY 240", "PSY 250", "PSY 255", "PSY 260"],
+      "placeholderLabel": "Fitness Wellness major elective"
+    },
+    {
+      "id": "prereq-only",
+      "type": "prereqOnly",
+      "title": "Required as a prerequisite (not counted in the major)",
+      "courses": ["CHM 151"],
+      "note": "CHM 151 is a prerequisite for BIO 338. It may count toward General Studies or general electives."
+    },
+    {
+      "id": "pathway",
+      "type": "chooseOne",
+      "title": "Pathway: select one",
+      "options": [
+        { "id": "standard", "label": "Standard Fitness Wellness BS (71 units)", "requirements": [] },
+        {
+          "id": "accelerated",
+          "label": "Accelerated Fitness Wellness BS / Athletic Training MS (94 units)",
+          "note": "The AT courses require admission to the Athletic Training MS. MAT 125 is the highest math required for this pathway.",
+          "requirements": [
+            { "id": "acc-foundations", "type": "all", "title": "Accelerated pathway: additional foundations", "courses": ["BIO 334", "MAT 125", "PHY 111", "PHY 111L"] },
+            {
+              "id": "acc-chem",
+              "type": "chooseOne",
+              "title": "Accelerated pathway: chemistry (4 units), select one",
+              "options": [
+                { "id": "chm151", "label": "CHM 151", "requirements": [{ "id": "acc-chem-151", "type": "all", "title": "CHM 151", "courses": ["CHM 151"] }] },
+                { "id": "chm130", "label": "CHM 130", "requirements": [{ "id": "acc-chem-130", "type": "all", "title": "CHM 130", "courses": ["CHM 130"] }] }
+              ]
+            },
+            { "id": "acc-at", "type": "all", "title": "Athletic Training Course Requirements (8 units)", "courses": ["AT 520", "AT 530", "AT 535"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "electiveLists": {},
+  "planSlots": { "Health Sciences - Fitness Wellness Major Elective": ["fw-elective"] },
+  "planAliases": { "FW 406": "FW 306" },
+  "notes": [
+    "FW 408: students must sign up, pay for, and take the ACSM Certified Exercise Physiologist (EP-C) certification, and hold a current department-approved CPR/First Aid certification before fieldwork.",
+    "Students double majoring in Fitness Wellness and Physical Education may substitute PE 495C for the internship course (the catalog note names HS 408; the Fitness Wellness internship course is FW 408).",
+    "FW 430 lists FW 343 as a prerequisite, but FW 343 is not in this degree's requirements or progression plan. This tool adds it so the plan respects the catalog; ask your advisor whether it is required for you.",
+    "The progression plan lists \"FW 406 Health Coaching Skills\"; the current catalog number is FW 306.",
+    "The progression plan also schedules CHM 151L, which is not a degree requirement (the CHM 151 description recommends it).",
+    "Up to 9 units of major prefix courses may also count toward General Studies requirements."
+  ]
+}
