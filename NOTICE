@@ -1,0 +1,38 @@
+Course Path Planner (Unofficial)
+Copyright 2026 HealthProf and contributors
+https://github.com/HealthProf/course_pre-reqs_planner
+
+This product includes software developed by HealthProf and contributors.
+
+Licensing
+- Source code (HTML, CSS, JavaScript, scripts and tests) is licensed under the
+  Apache License, Version 2.0. See LICENSE.
+- Data files and written content created for this project (the encoded
+  requisite logic and degree requirement files in data/, documentation, and
+  the text of the user interface) are licensed under the Creative Commons
+  Attribution 4.0 International License (CC BY 4.0). See LICENSES/CC-BY-4.0.txt.
+
+Attribution
+If you redistribute this project or a work based on it, in whole or in part,
+modified or not, keep this NOTICE file and credit the original as:
+
+  "Course Path Planner (Unofficial)" by HealthProf and contributors,
+  https://github.com/HealthProf/course_pre-reqs_planner,
+  code under Apache-2.0, data and text under CC BY 4.0.
+
+and state that you changed it, if you did.
+
+Not affiliated with Northern Arizona University
+This is an unofficial, student-built tool. It is not affiliated with,
+endorsed by, sponsored by, or maintained by Northern Arizona University (NAU).
+The university's name is used only to describe the courses the tool covers.
+Names, marks and logos of Northern Arizona University belong to the
+university; no license to them is granted by this project.
+
+Third-party material
+Course titles, unit values, section offerings, requisite wording and degree
+requirements were compiled from the public NAU Academic Catalog 2026-2027
+(https://catalog.nau.edu) on December 4, 2026. Catalog wording quoted in
+data/source/ and shown in the app is reproduced for reference and remains the
+property of its owner; the licenses above cover this project's own work, not
+the catalog itself.
