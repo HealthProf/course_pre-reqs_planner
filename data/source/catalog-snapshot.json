@@ -1,0 +1,2582 @@
+{
+ "source": "https://catalog.nau.edu course pages",
+ "catalogYear": "2627",
+ "term": "1267",
+ "fetchedAt": "2026-12-04",
+ "courses": {
+  "AHB 350": {
+   "scope": "degree",
+   "code": "AHB 350",
+   "found": true,
+   "courseId": "012366",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012366&term=1267",
+   "title": "Inequality, Social Justice And Global Citizenship In The 21st Century",
+   "units": "3",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Junior Status or higher",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "AHB 375": {
+   "scope": "degree",
+   "code": "AHB 375",
+   "found": true,
+   "courseId": "012572",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012572&term=1267",
+   "title": "Community Planning And Sustainable Practices",
+   "units": "3",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Junior Status or higher",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "AIS 450": {
+   "scope": "degree",
+   "code": "AIS 450",
+   "found": true,
+   "courseId": "009567",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=009567&term=1267",
+   "title": "Indigenous Healthcare, Promotion, And Policy",
+   "units": "3",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Junior Status or higher",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "ANT 230": {
+   "scope": "degree",
+   "code": "ANT 230",
+   "found": true,
+   "courseId": "012672",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012672&term=1267",
+   "title": "Global Migration And Human Rights",
+   "units": "3",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "LS: Global Diversity GS: Global Diversity GS: Social & Political Worlds GS: Social & Political Worlds + Global LS: Social & Political Worlds + Global LS: Social and Political Worlds",
+   "descriptionRequisiteNotes": []
+  },
+  "ANT 280": {
+   "scope": "degree",
+   "code": "ANT 280",
+   "found": true,
+   "courseId": "012702",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012702&term=1267",
+   "title": "Shamans, Surgeons, And Syndromes: Global Health And Healing",
+   "units": "3",
+   "sections": [
+    "Fall 2026"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "LS: Global Diversity GS: Global Diversity GS: Social & Political Worlds GS: Social & Political Worlds + Global LS: Cultural Understanding LS: Cultural Understanding + Global",
+   "descriptionRequisiteNotes": []
+  },
+  "ANT 480": {
+   "scope": "degree",
+   "code": "ANT 480",
+   "found": true,
+   "courseId": "000365",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=000365&term=1267",
+   "title": "Medical Anthropology",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "AT 200": {
+   "scope": "degree",
+   "code": "AT 200",
+   "found": true,
+   "courseId": "000765",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=000765&term=1267",
+   "title": "Prevention Of Athletic Injuries And Emergency Care",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "AT 520": {
+   "scope": "degree",
+   "code": "AT 520",
+   "found": true,
+   "courseId": "011381",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011381&term=1267",
+   "title": "Anatomy For Athletic Trainers",
+   "units": "3",
+   "sections": [
+    "Fall 2026"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Admission to Athletic Training MS",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "AT 530": {
+   "scope": "degree",
+   "code": "AT 530",
+   "found": true,
+   "courseId": "011384",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011384&term=1267",
+   "title": "Therapeutic Modalities",
+   "units": "3",
+   "sections": [
+    "Fall 2026"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Admission to Athletic Training MS",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "AT 535": {
+   "scope": "degree",
+   "code": "AT 535",
+   "found": true,
+   "courseId": "011385",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011385&term=1267",
+   "title": "Pathophysiology Of Medical Conditions In Athletic Training",
+   "units": "2",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Admission to Athletic Training MS",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "BIO 181": {
+   "scope": "degree",
+   "code": "BIO 181",
+   "found": true,
+   "courseId": "000906",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=000906&term=1267",
+   "title": "Unity Of Life I: Life Of The Cell",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Winter 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Science Lit - Natural Sciences LS: Science and Applied Science",
+   "descriptionRequisiteNotes": [
+    "Recommended: high school algebra, biology, and chemistry."
+   ]
+  },
+  "BIO 181L": {
+   "scope": "degree",
+   "code": "BIO 181L",
+   "found": true,
+   "courseId": "009712",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=009712&term=1267",
+   "title": "Unity Of Life I Laboratory",
+   "units": "1",
+   "sections": [
+    "Fall 2026",
+    "Winter 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite or Corequisite: BIO 181",
+   "attributes": "GS: Methods - Natural Sciences LS: Lab Science",
+   "descriptionRequisiteNotes": []
+  },
+  "BIO 192": {
+   "scope": "degree",
+   "code": "BIO 192",
+   "found": true,
+   "courseId": "003154",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=003154&term=1267",
+   "title": "Introduction To Exercise Science",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "BIO 201": {
+   "scope": "degree",
+   "code": "BIO 201",
+   "found": true,
+   "courseId": "000916",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=000916&term=1267",
+   "title": "Human Anatomy/Physiology I",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: BIO 181 Corequisite: BIO 201L",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "BIO 201L": {
+   "scope": "degree",
+   "code": "BIO 201L",
+   "found": true,
+   "courseId": "010538",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010538&term=1267",
+   "title": "Human Anatomy/Physiology I Lab",
+   "units": "1",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Pre- or Corequisite: BIO 201",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "BIO 202": {
+   "scope": "degree",
+   "code": "BIO 202",
+   "found": true,
+   "courseId": "000917",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=000917&term=1267",
+   "title": "Human Anatomy/Physiology II",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: BIO 201 and BIO 201L Corequisite: BIO 202L",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "BIO 202L": {
+   "scope": "degree",
+   "code": "BIO 202L",
+   "found": true,
+   "courseId": "010539",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010539&term=1267",
+   "title": "Human Anatomy/Physiology II Lab",
+   "units": "1",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: BIO 201 Pre- or Corequisite: BIO 202",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "BIO 205": {
+   "scope": "degree",
+   "code": "BIO 205",
+   "found": true,
+   "courseId": "000918",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=000918&term=1267",
+   "title": "Microbiology",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: BIO 181 Corequisite: BIO 205L",
+   "attributes": "GS: Science Lit - Natural Sciences LS: Science and Applied Science",
+   "descriptionRequisiteNotes": [
+    "Recommended: CHM 130 or CHM 151."
+   ]
+  },
+  "BIO 205L": {
+   "scope": "degree",
+   "code": "BIO 205L",
+   "found": true,
+   "courseId": "010665",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010665&term=1267",
+   "title": "Microbiology Lab",
+   "units": "1",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: BIO 181 Pre- or Corequisite: BIO 205",
+   "attributes": "GS: Methods - Natural Sciences LS: Lab Science",
+   "descriptionRequisiteNotes": []
+  },
+  "BIO 334": {
+   "scope": "degree",
+   "code": "BIO 334",
+   "found": true,
+   "courseId": "003157",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=003157&term=1267",
+   "title": "Functional Anatomy And Kinesiology",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: ((MAT 125 or Math Placement Test Results (ALEKS/MATHA 65+; MATHC 65+; PLACE 70+)) and (BIO 192 and BIO 201)",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "BIO 338": {
+   "scope": "degree",
+   "code": "BIO 338",
+   "found": true,
+   "courseId": "003160",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=003160&term=1267",
+   "title": "Physiology Of Exercise",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: BIO 192, BIO 201, BIO 202, and CHM 151",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "CCJ 310": {
+   "scope": "degree",
+   "code": "CCJ 310",
+   "found": true,
+   "courseId": "001488",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=001488&term=1267",
+   "title": "Youth, Crime, And Justice",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "CCJ 395": {
+   "scope": "degree",
+   "code": "CCJ 395",
+   "found": true,
+   "courseId": "010252",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010252&term=1267",
+   "title": "Borders, Immigration, And Human Rights",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: (Junior Status or higher) or International Exchange Student Group",
+   "attributes": "GS: Social & Political Worlds LS: Social and Political Worlds",
+   "descriptionRequisiteNotes": []
+  },
+  "CHM 130": {
+   "scope": "degree",
+   "code": "CHM 130",
+   "found": true,
+   "courseId": "001278",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=001278&term=1267",
+   "title": "Fundamental Chemistry",
+   "units": "4",
+   "sections": [
+    "Fall 2026"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: (MAT 108, MAT 110 or MAT 114 w/ a grade of C or better) or Math Placement Test Results (ALEKS 50+) or Pre- or Corequisite: STA 270",
+   "attributes": "GS: Science Lit - Natural Sciences LS: Science and Applied Science",
+   "descriptionRequisiteNotes": []
+  },
+  "CHM 151": {
+   "scope": "degree",
+   "code": "CHM 151",
+   "found": true,
+   "courseId": "001281",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=001281&term=1267",
+   "title": "General Chemistry I",
+   "units": "4",
+   "sections": [
+    "Fall 2026",
+    "Winter 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: (MAT 108, MAT 110 or MAT 114 with a grade of C or better) or Math Placement Test Results (ALEKS 50+)",
+   "attributes": "GS: Science Lit - Natural Sciences LS: Science and Applied Science",
+   "descriptionRequisiteNotes": [
+    "Prerequisites: high school chemistry or CHM 100 plus intermediate algebra; recommended: CHM 151L."
+   ]
+  },
+  "CHM 230": {
+   "scope": "degree",
+   "code": "CHM 230",
+   "found": true,
+   "courseId": "001290",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=001290&term=1267",
+   "title": "Fundamental Organic Chemistry",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: CHM 130 or (CHM 151 and CHM 152)",
+   "attributes": "GS: Science Lit - Natural Sciences LS: Science and Applied Science",
+   "descriptionRequisiteNotes": []
+  },
+  "CHM 235": {
+   "scope": "degree",
+   "code": "CHM 235",
+   "found": true,
+   "courseId": "001293",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=001293&term=1267",
+   "title": "General Organic Chemistry I",
+   "units": "4",
+   "sections": [
+    "Fall 2026",
+    "Winter 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: CHM 152 with a grade of C or better",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "CHM 360": {
+   "scope": "degree",
+   "code": "CHM 360",
+   "found": true,
+   "courseId": "001320",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=001320&term=1267",
+   "title": "Fundamental Biochemistry",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Winter 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: BIO 181, 181L and (CHM 230 or CHM 235)",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "CST 323": {
+   "scope": "degree",
+   "code": "CST 323",
+   "found": true,
+   "courseId": "007613",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=007613&term=1267",
+   "title": "Intercultural Communication",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Sophomore Status or higher",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "CST 475": {
+   "scope": "degree",
+   "code": "CST 475",
+   "found": true,
+   "courseId": "009657",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=009657&term=1267",
+   "title": "Health Communication",
+   "units": "3",
+   "sections": [
+    "Fall 2026"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Junior Status or higher",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "CST 477": {
+   "scope": "degree",
+   "code": "CST 477",
+   "found": true,
+   "courseId": "007687",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=007687&term=1267",
+   "title": "Mediation And Conflict Management.",
+   "units": "3",
+   "sections": [
+    "Fall 2026"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Junior Status or higher",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "DIS 201": {
+   "scope": "degree",
+   "code": "DIS 201",
+   "found": true,
+   "courseId": "010345",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010345&term=1267",
+   "title": "Introduction To Disability Studies",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Social & Political Worlds LS: Social and Political Worlds",
+   "descriptionRequisiteNotes": []
+  },
+  "DIS 309": {
+   "scope": "degree",
+   "code": "DIS 309",
+   "found": true,
+   "courseId": "010850",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010850&term=1267",
+   "title": "Disability History",
+   "units": "3",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Social & Political Worlds LS: Cultural Understanding",
+   "descriptionRequisiteNotes": []
+  },
+  "DIS 410": {
+   "scope": "degree",
+   "code": "DIS 410",
+   "found": true,
+   "courseId": "013038",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=013038&term=1267",
+   "title": "Disability Law",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: DIS 201",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "EMGT 302": {
+   "scope": "degree",
+   "code": "EMGT 302",
+   "found": true,
+   "courseId": "011333",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011333&term=1267",
+   "title": "Introduction To Emergency Management",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Junior Status or higher or pursuing a certificate within the Department of Public Administration and Justice Studies",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "EMGT 340": {
+   "scope": "degree",
+   "code": "EMGT 340",
+   "found": true,
+   "courseId": "009911",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=009911&term=1267",
+   "title": "Administration For Emergency Services",
+   "units": "3",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Junior Status or higher or pursuing a certificate within the Department of Public Administration and Justice Studies",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "EMGT 410": {
+   "scope": "degree",
+   "code": "EMGT 410",
+   "found": true,
+   "courseId": "011335",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011335&term=1267",
+   "title": "Emergency Planning",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Junior Status or higher or pursuing a certificate within the Department of Public Administration and Justice Studies",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "EMGT 440": {
+   "scope": "degree",
+   "code": "EMGT 440",
+   "found": true,
+   "courseId": "011337",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011337&term=1267",
+   "title": "Disaster Recovery",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Junior Status or higher or pursuing a certificate within the Department of Public Administration and Justice Studies",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "ENV 181": {
+   "scope": "degree",
+   "code": "ENV 181",
+   "found": true,
+   "courseId": "009900",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=009900&term=1267",
+   "title": "Environmental Sustainability",
+   "units": "3",
+   "sections": [
+    "Fall 2026"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Science Lit - Natural Sciences LS: Science and Applied Science",
+   "descriptionRequisiteNotes": []
+  },
+  "ENV 415": {
+   "scope": "degree",
+   "code": "ENV 415",
+   "found": true,
+   "courseId": "013274",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=013274&term=1267",
+   "title": "Climate Change And Society",
+   "units": "3",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Junior Status or higher",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "ES 260": {
+   "scope": "degree",
+   "code": "ES 260",
+   "found": true,
+   "courseId": "012096",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012096&term=1267",
+   "title": "Race And Sports",
+   "units": "3",
+   "sections": [
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "LS: U.S. Ethnic Diversity GS: U.S. Ethnic Diversity GS: Arts & Humanities GS: Arts & Humanities + U.S. Ethnic LS: Aesthetic & Humanistic Inquiry LS: Aesthetic & Humanistic Inquiry + US Ethnic",
+   "descriptionRequisiteNotes": []
+  },
+  "FW 275": {
+   "scope": "degree",
+   "code": "FW 275",
+   "found": true,
+   "courseId": "014296",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=014296&term=1267",
+   "title": "Exercise Leadership",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: BIO 192 and HS 200",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "FW 299": {
+   "scope": "degree",
+   "code": "FW 299",
+   "found": true,
+   "courseId": "011689",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011689&term=1267",
+   "title": "Special Topics",
+   "units": "1-3",
+   "sections": [],
+   "noSectionsOffered": true,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "FW 306": {
+   "scope": "degree",
+   "code": "FW 306",
+   "found": true,
+   "courseId": "010869",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010869&term=1267",
+   "title": "Health Coaching Skills",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: PSY 101, HS 200, and NTS 135 with grades of C or better in each",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "FW 321": {
+   "scope": "degree",
+   "code": "FW 321",
+   "found": true,
+   "courseId": "010865",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010865&term=1267",
+   "title": "Stress Management",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Health Sciences-Allied Health (BS) or (PSY 101 and (HS 200 or HS 205) with grades of C or better in each)",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "FW 325": {
+   "scope": "degree",
+   "code": "FW 325",
+   "found": true,
+   "courseId": "010485",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010485&term=1267",
+   "title": "Applied Movement Analysis And Motor Learning",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: BIO 192, BIO 201, BIO 201L, and HS 200 with grades of C or better in each",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "FW 330": {
+   "scope": "degree",
+   "code": "FW 330",
+   "found": true,
+   "courseId": "010866",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010866&term=1267",
+   "title": "Health Risk Appraisal And Fitness Assessment",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: FW 325, BIO 202, BIO 202L, NTS 135 with grades of C or better in each",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "FW 360W": {
+   "scope": "degree",
+   "code": "FW 360W",
+   "found": true,
+   "courseId": "014411",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=014411&term=1267",
+   "title": "Exercise Considerations For Special Populations",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Junior Level Writing Requirement LS: Junior Writing Requirement HS 200, BIO 181, BIO 192, BIO 201, BIO 201L, FW 275, and English Foundation",
+   "descriptionRequisiteNotes": []
+  },
+  "FW 380": {
+   "scope": "degree",
+   "code": "FW 380",
+   "found": true,
+   "courseId": "012892",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012892&term=1267",
+   "title": "Strength And Conditioning Program Design",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: BIO 192, BIO 201, BIO 201L, and HS 200",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "FW 399": {
+   "scope": "degree",
+   "code": "FW 399",
+   "found": true,
+   "courseId": "011690",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011690&term=1267",
+   "title": "Special Topics",
+   "units": "1-3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "FW 405": {
+   "scope": "degree",
+   "code": "FW 405",
+   "found": true,
+   "courseId": "010868",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010868&term=1267",
+   "title": "Worksite Health Promotion",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: HS 200 and NTS 135 with grades of C or better",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "FW 408": {
+   "scope": "degree",
+   "code": "FW 408",
+   "found": true,
+   "courseId": "012766",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012766&term=1267",
+   "title": "Fieldwork Experience",
+   "units": "1-12",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: (BIO 181, BIO 192, BIO 201, BIO 201L, BIO 202, BIO 202L, BIO 338, HS 200, NTS 135, NTS 425, PSY 101, FW 275, FW 325, FW 321, FW 330, FW 360W, FW 405, FW 406, and FW 420C) with grades of C or better",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "FW 420C": {
+   "scope": "degree",
+   "code": "FW 420C",
+   "found": true,
+   "courseId": "010870",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010870&term=1267",
+   "title": "Exercise Program Design And Modification",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: HS 200, BIO 192, BIO 201, BIO 202, FW 325, FW 330, and NTS 135 Pre- or Corequisite: FW 380 Prerequisites must have grades of C or better",
+   "attributes": "GS: Senior Capstone LS: Senior Capstone",
+   "descriptionRequisiteNotes": []
+  },
+  "FW 430": {
+   "scope": "degree",
+   "code": "FW 430",
+   "found": true,
+   "courseId": "010871",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010871&term=1267",
+   "title": "Professional Practice And Responsibilities",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: HS 200, BIO 192, BIO 201, BIO 202, FW 325, FW 330, FW 343, FW 420C, and any Nutrition (NTS) course",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "GSP 414": {
+   "scope": "degree",
+   "code": "GSP 414",
+   "found": true,
+   "courseId": "013635",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=013635&term=1267",
+   "title": "Planning Sustainable Cities",
+   "units": "3",
+   "sections": [
+    "Fall 2026"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "GSP 415": {
+   "scope": "degree",
+   "code": "GSP 415",
+   "found": true,
+   "courseId": "013042",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=013042&term=1267",
+   "title": "Climate Change And Society",
+   "units": "3",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "GSP 470": {
+   "scope": "degree",
+   "code": "GSP 470",
+   "found": true,
+   "courseId": "011853",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011853&term=1267",
+   "title": "Uneven Development: Geographies Of Poverty, Wealth, And Inequality",
+   "units": "3",
+   "sections": [],
+   "noSectionsOffered": true,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "HA 240": {
+   "scope": "degree",
+   "code": "HA 240",
+   "found": true,
+   "courseId": "003885",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=003885&term=1267",
+   "title": "Restaurant Operations And Management",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Pre- or Corequisite: HA 100 or (Hotel and Restaurant Management MINOR, Health Science Nutrition & Food BS or Nutrition and Foods Minor) or International Exchange Student Group",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "HA 243": {
+   "scope": "degree",
+   "code": "HA 243",
+   "found": true,
+   "courseId": "003889",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=003889&term=1267",
+   "title": "Foundations In Kitchen Operations",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: (HA 240 and (Hotel & Restaurant Mgt (BS) or Hospitality Business Administration (BPrS)) or (Health Science Nutrition & Food (BS) or Brewing & Fermentation Sciences (UCRT))",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "HS 200": {
+   "scope": "degree",
+   "code": "HS 200",
+   "found": true,
+   "courseId": "004339",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=004339&term=1267",
+   "title": "Healthy Lifestyles",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Social & Political Worlds LS: Social and Political Worlds",
+   "descriptionRequisiteNotes": []
+  },
+  "HS 205": {
+   "scope": "degree",
+   "code": "HS 205",
+   "found": true,
+   "courseId": "010025",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010025&term=1267",
+   "title": "Foundations Of Public Health",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Social & Political Worlds LS: Social and Political Worlds",
+   "descriptionRequisiteNotes": []
+  },
+  "HS 250": {
+   "scope": "degree",
+   "code": "HS 250",
+   "found": true,
+   "courseId": "004363",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=004363&term=1267",
+   "title": "Prevention Concepts For Risky Health Behaviors",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "HS 300": {
+   "scope": "degree",
+   "code": "HS 300",
+   "found": true,
+   "courseId": "004349",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=004349&term=1267",
+   "title": "Human Diseases",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite or Corequisite: BIO 202, BIO 202L or Allied Health BS",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "HS 305": {
+   "scope": "degree",
+   "code": "HS 305",
+   "found": true,
+   "courseId": "004352",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=004352&term=1267",
+   "title": "Theories Of Health Behaviors",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: HS 200 and HS 205 with grades of C or better",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "HS 306": {
+   "scope": "degree",
+   "code": "HS 306",
+   "found": true,
+   "courseId": "010026",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010026&term=1267",
+   "title": "Methods For Community Health Promotion",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: HS 250 with a grade of C or better Corequisite: HS 305",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "HS 311": {
+   "scope": "degree",
+   "code": "HS 311",
+   "found": true,
+   "courseId": "014355",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=014355&term=1267",
+   "title": "Public Health Program Evaluation",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: (HS 205 and (PSY 230 or STA 270)) with grades of C or better.",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "HS 313": {
+   "scope": "degree",
+   "code": "HS 313",
+   "found": true,
+   "courseId": "004373",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=004373&term=1267",
+   "title": "Environmental Health",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "HS 317": {
+   "scope": "degree",
+   "code": "HS 317",
+   "found": true,
+   "courseId": "010470",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010470&term=1267",
+   "title": "Maternal, Child, And Sexual Health",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: HS 205 with a grade of C or better",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "HS 320": {
+   "scope": "degree",
+   "code": "HS 320",
+   "found": true,
+   "courseId": "012053",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012053&term=1267",
+   "title": "Mind-body Health",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "HS 390W": {
+   "scope": "degree",
+   "code": "HS 390W",
+   "found": true,
+   "courseId": "004389",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=004389&term=1267",
+   "title": "Current Health Issues",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Foundation English Requirement and HS 205 with grades of C or better",
+   "attributes": "GS: Junior Level Writing Requirement LS: Junior Writing Requirement",
+   "descriptionRequisiteNotes": []
+  },
+  "HS 403C": {
+   "scope": "degree",
+   "code": "HS 403C",
+   "found": true,
+   "courseId": "004353",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=004353&term=1267",
+   "title": "Planning, Implementing And Evaluating Health Promotion Programs",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: HS 305, HS 306, HS 311, and HS 390W with grades of C or better",
+   "attributes": "GS: Senior Capstone LS: Senior Capstone",
+   "descriptionRequisiteNotes": []
+  },
+  "HS 404": {
+   "scope": "degree",
+   "code": "HS 404",
+   "found": true,
+   "courseId": "004358",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=004358&term=1267",
+   "title": "Principles Of Epidemiology",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: ((HS 205, HS 300, and (STA 270 or PSY 230)) with grades of C or better)",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "HS 408": {
+   "scope": "degree",
+   "code": "HS 408",
+   "found": true,
+   "courseId": "011963",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011963&term=1267",
+   "title": "Fieldwork Experience",
+   "units": "1-9",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: (Public Health Milestone or Health Sciences: Allied Health) and Instructor consent",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "HS 410": {
+   "scope": "degree",
+   "code": "HS 410",
+   "found": true,
+   "courseId": "004372",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=004372&term=1267",
+   "title": "Organization & Administration Of Health Services",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: (HS 205 and HS 300) with a grades of C or better",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "HS 417": {
+   "scope": "degree",
+   "code": "HS 417",
+   "found": true,
+   "courseId": "012665",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012665&term=1267",
+   "title": "Future Directions In Public Health",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Admission to Health Sciences-Public Health (BS) and Senior status or higher",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "HS 460C": {
+   "scope": "degree",
+   "code": "HS 460C",
+   "found": true,
+   "courseId": "011532",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011532&term=1267",
+   "title": "Leadership And Interprofessional Team Work For Health Professionals",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Allied Health Milestone",
+   "attributes": "GS: Senior Capstone LS: Senior Capstone",
+   "descriptionRequisiteNotes": []
+  },
+  "HS 485": {
+   "scope": "degree",
+   "code": "HS 485",
+   "found": true,
+   "courseId": "004388",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=004388&term=1267",
+   "title": "Undergraduate Research",
+   "units": "1-6",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": [
+    "Department consent required.",
+    "Prerequisite: research adviser's approval."
+   ]
+  },
+  "HS 497": {
+   "scope": "degree",
+   "code": "HS 497",
+   "found": true,
+   "courseId": "004390",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=004390&term=1267",
+   "title": "Independent Study",
+   "units": "1-6",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": [
+    "Instructor consent required.",
+    "Please complete the Independent Study Proposal form and obtain signatures of approval BEFORE registering."
+   ]
+  },
+  "JUS 338": {
+   "scope": "degree",
+   "code": "JUS 338",
+   "found": true,
+   "courseId": "010719",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010719&term=1267",
+   "title": "Mentally Impaired Offenders",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Junior Status or higher",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "JUS 414": {
+   "scope": "degree",
+   "code": "JUS 414",
+   "found": true,
+   "courseId": "011165",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011165&term=1267",
+   "title": "Juvenile Justice In The United States",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Junior Status or higher",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "LEA 303": {
+   "scope": "degree",
+   "code": "LEA 303",
+   "found": true,
+   "courseId": "012801",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012801&term=1267",
+   "title": "Management For This Millennium",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Junior Status or higher",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "MAT 125": {
+   "scope": "degree",
+   "code": "MAT 125",
+   "found": true,
+   "courseId": "005205",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=005205&term=1267",
+   "title": "Precalculus Mathematics",
+   "units": "4",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: (MAT 108 or MAT 110 with a grade of C or better); or Math Placement Test Results (MTHPLACE 50+; ALEKS 50+; PLACE 55+); or International Exchange Student Group",
+   "attributes": "GS: Foundation Requirement GS: Science Lit - Natural Sciences LS: Foundation Requirement",
+   "descriptionRequisiteNotes": []
+  },
+  "NTS 135": {
+   "scope": "degree",
+   "code": "NTS 135",
+   "found": true,
+   "courseId": "006097",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=006097&term=1267",
+   "title": "Human Nutrition",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Science Lit - Natural Sciences LS: Science and Applied Science",
+   "descriptionRequisiteNotes": []
+  },
+  "NTS 159": {
+   "scope": "degree",
+   "code": "NTS 159",
+   "found": true,
+   "courseId": "013519",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=013519&term=1267",
+   "title": "Nutrition Careers And Healthcare Systems",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "NTS 250": {
+   "scope": "degree",
+   "code": "NTS 250",
+   "found": true,
+   "courseId": "012468",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012468&term=1267",
+   "title": "Food Is Medicine",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: NTS 135",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "NTS 325W": {
+   "scope": "degree",
+   "code": "NTS 325W",
+   "found": true,
+   "courseId": "012469",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012469&term=1267",
+   "title": "Nutrition Research And Communication",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: ((NTS 135, (PSY 230 or STA 270), and HS 200) with grades of C or better); and Foundation English Requirement",
+   "attributes": "GS: Junior Level Writing Requirement LS: Junior Writing Requirement",
+   "descriptionRequisiteNotes": []
+  },
+  "NTS 335": {
+   "scope": "degree",
+   "code": "NTS 335",
+   "found": true,
+   "courseId": "012292",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012292&term=1267",
+   "title": "Culinary Arts And Food Science For Health",
+   "units": "3",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: NTS 135, NTS 250, HA 240, and HA 243",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "NTS 355": {
+   "scope": "degree",
+   "code": "NTS 355",
+   "found": true,
+   "courseId": "012296",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012296&term=1267",
+   "title": "Nutrition Education And Counseling",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: NTS 135",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "NTS 356": {
+   "scope": "degree",
+   "code": "NTS 356",
+   "found": true,
+   "courseId": "012294",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012294&term=1267",
+   "title": "Nutrition And Metabolism",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: NTS 250, BIO 201, BIO 202, and (CHM 130 or CHM 151)",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "NTS 407": {
+   "scope": "degree",
+   "code": "NTS 407",
+   "found": true,
+   "courseId": "012488",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012488&term=1267",
+   "title": "Medical Nutrition Therapy I",
+   "units": "3",
+   "sections": [
+    "Fall 2026"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: NTS 356",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "NTS 408": {
+   "scope": "degree",
+   "code": "NTS 408",
+   "found": true,
+   "courseId": "012626",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012626&term=1267",
+   "title": "Fieldwork Experience",
+   "units": "9",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": [
+    "Instructor consent required."
+   ]
+  },
+  "NTS 415": {
+   "scope": "degree",
+   "code": "NTS 415",
+   "found": true,
+   "courseId": "012490",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012490&term=1267",
+   "title": "Nutrition Across The Life Cycle",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: NTS 135",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "NTS 417": {
+   "scope": "degree",
+   "code": "NTS 417",
+   "found": true,
+   "courseId": "013520",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=013520&term=1267",
+   "title": "Medical Nutrition Therapy II",
+   "units": "3",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: NTS 407",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "NTS 425": {
+   "scope": "degree",
+   "code": "NTS 425",
+   "found": true,
+   "courseId": "012293",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012293&term=1267",
+   "title": "Nutrition For Sport Performance & Wellness",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: BIO 201, BIO 201L, BIO 202, BIO 202L, and NTS 135 with grades of C or better in each",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "NTS 435": {
+   "scope": "degree",
+   "code": "NTS 435",
+   "found": true,
+   "courseId": "012295",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012295&term=1267",
+   "title": "Global Nutrition And Foods",
+   "units": "3",
+   "sections": [
+    "Fall 2026"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: NTS 135 and NTS 335",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "NTS 445": {
+   "scope": "degree",
+   "code": "NTS 445",
+   "found": true,
+   "courseId": "012470",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012470&term=1267",
+   "title": "Food Service Management",
+   "units": "3",
+   "sections": [
+    "Fall 2026"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: NTS 135 and HA 240",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "NTS 456C": {
+   "scope": "degree",
+   "code": "NTS 456C",
+   "found": true,
+   "courseId": "012297",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012297&term=1267",
+   "title": "Nutrition For Community Wellness",
+   "units": "3",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: NTS 325W, NTS 335, NTS 355, NTS 415, and Senior status",
+   "attributes": "GS: Senior Capstone LS: Senior Capstone",
+   "descriptionRequisiteNotes": []
+  },
+  "NTS 459": {
+   "scope": "degree",
+   "code": "NTS 459",
+   "found": true,
+   "courseId": "013521",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=013521&term=1267",
+   "title": "Current Trends In Nutrition, Foods, And Dietetics",
+   "units": "3",
+   "sections": [
+    "Fall 2026"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Senior Status or higher",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "PADM 301": {
+   "scope": "degree",
+   "code": "PADM 301",
+   "found": true,
+   "courseId": "010515",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010515&term=1267",
+   "title": "Introduction To Public Administration",
+   "units": "3",
+   "sections": [
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Junior Status or higher",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "PADM 410": {
+   "scope": "degree",
+   "code": "PADM 410",
+   "found": true,
+   "courseId": "011148",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011148&term=1267",
+   "title": "Public Policy Formation And Strategies",
+   "units": "3",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: PADM 301 and Junior Status or higher",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "PE 210": {
+   "scope": "degree",
+   "code": "PE 210",
+   "found": true,
+   "courseId": "013349",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=013349&term=1267",
+   "title": "Movement In Action",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Science Lit - Social Sciences LS: Science and Applied Science",
+   "descriptionRequisiteNotes": []
+  },
+  "PE 315": {
+   "scope": "degree",
+   "code": "PE 315",
+   "found": true,
+   "courseId": "004356",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=004356&term=1267",
+   "title": "Effective Teaching In Physical Education",
+   "units": "3",
+   "sections": [],
+   "noSectionsOffered": true,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "PE 495C": {
+   "scope": "degree",
+   "code": "PE 495C",
+   "found": true,
+   "courseId": "010893",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010893&term=1267",
+   "title": "Supervised Teaching: Secondary",
+   "units": "12",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Student Teaching Milestone and (Secondary Education Milestone or ISTEP Student Group or SITE Student Group)",
+   "attributes": "GS: Senior Capstone LS: Senior Capstone",
+   "descriptionRequisiteNotes": []
+  },
+  "PHI 331": {
+   "scope": "degree",
+   "code": "PHI 331",
+   "found": true,
+   "courseId": "006480",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=006480&term=1267",
+   "title": "Environmental Ethics",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Arts & Humanities LS: Aesthetic & Humanistic Inquiry",
+   "descriptionRequisiteNotes": []
+  },
+  "PHI 332": {
+   "scope": "degree",
+   "code": "PHI 332",
+   "found": true,
+   "courseId": "006482",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=006482&term=1267",
+   "title": "Health Care Ethics",
+   "units": "3",
+   "sections": [
+    "Winter 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Arts & Humanities LS: Aesthetic & Humanistic Inquiry",
+   "descriptionRequisiteNotes": [
+    "Recommended: 3 units of philosophy (PHI) coursework."
+   ]
+  },
+  "PHY 111": {
+   "scope": "degree",
+   "code": "PHY 111",
+   "found": true,
+   "courseId": "006647",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=006647&term=1267",
+   "title": "General Physics I",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Winter 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Pre- or Corequisite: MAT 125. Co-Requisite: PHY 111L.",
+   "attributes": "GS: Science Lit - Natural Sciences LS: Science and Applied Science",
+   "descriptionRequisiteNotes": []
+  },
+  "PHY 111L": {
+   "scope": "degree",
+   "code": "PHY 111L",
+   "found": true,
+   "courseId": "006648",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=006648&term=1267",
+   "title": "General Physics I Lab",
+   "units": "1",
+   "sections": [
+    "Fall 2026",
+    "Winter 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Pre- or Corequisite: MAT 125. Corequisite: PHY 111.",
+   "attributes": "GS: Methods - Natural Sciences LS: Lab Science",
+   "descriptionRequisiteNotes": []
+  },
+  "POS 344": {
+   "scope": "degree",
+   "code": "POS 344",
+   "found": true,
+   "courseId": "006841",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=006841&term=1267",
+   "title": "Environmental Movements",
+   "units": "3",
+   "sections": [
+    "Fall 2026"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Social & Political Worlds LS: Social and Political Worlds",
+   "descriptionRequisiteNotes": []
+  },
+  "PRM 216": {
+   "scope": "degree",
+   "code": "PRM 216",
+   "found": true,
+   "courseId": "006977",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=006977&term=1267",
+   "title": "Wilderness First Responder",
+   "units": "3",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "PRM 358": {
+   "scope": "degree",
+   "code": "PRM 358",
+   "found": true,
+   "courseId": "006991",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=006991&term=1267",
+   "title": "Inclusive Recreation Services",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Pre- or Corequisite: (PRM 220 and PRM 350); or (Admission to Disability Studies Minor or Health Sciences-Public Health BS)",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "PSY 101": {
+   "scope": "degree",
+   "code": "PSY 101",
+   "found": true,
+   "courseId": "007190",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=007190&term=1267",
+   "title": "Introduction To Psychology",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Winter 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Science Lit - Social Sciences LS: Social and Political Worlds",
+   "descriptionRequisiteNotes": []
+  },
+  "PSY 215": {
+   "scope": "degree",
+   "code": "PSY 215",
+   "found": true,
+   "courseId": "011473",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011473&term=1267",
+   "title": "Abnormal Psychology",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: PSY 101 or 101H",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "PSY 227": {
+   "scope": "degree",
+   "code": "PSY 227",
+   "found": true,
+   "courseId": "007197",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=007197&term=1267",
+   "title": "Introduction To Personality",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: PSY 101",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "PSY 230": {
+   "scope": "degree",
+   "code": "PSY 230",
+   "found": true,
+   "courseId": "007198",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=007198&term=1267",
+   "title": "Introduction To Statistics In Psychology",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Winter 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: PSY 101 and Math Foundation Requirement with grades of C or better",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "PSY 240": {
+   "scope": "degree",
+   "code": "PSY 240",
+   "found": true,
+   "courseId": "007201",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=007201&term=1267",
+   "title": "Developmental Psychology",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Winter 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: PSY 101",
+   "attributes": "GS: Social & Political Worlds LS: Social and Political Worlds",
+   "descriptionRequisiteNotes": []
+  },
+  "PSY 250": {
+   "scope": "degree",
+   "code": "PSY 250",
+   "found": true,
+   "courseId": "007202",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=007202&term=1267",
+   "title": "Social Psychology",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: PSY 101",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "PSY 255": {
+   "scope": "degree",
+   "code": "PSY 255",
+   "found": true,
+   "courseId": "010327",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010327&term=1267",
+   "title": "Introduction To Cognitive & Behavioral Neuroscience",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: PSY 101",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "PSY 260": {
+   "scope": "degree",
+   "code": "PSY 260",
+   "found": true,
+   "courseId": "010328",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010328&term=1267",
+   "title": "Cognitive Psychology",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Winter 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: PSY 101",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "PSY 290": {
+   "scope": "degree",
+   "code": "PSY 290",
+   "found": true,
+   "courseId": "007204",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=007204&term=1267",
+   "title": "Research Methods In Psychology",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: (PSY 230 or Multidisciplinary Engineering BS, User Experience Emphasis)",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "REL 361": {
+   "scope": "degree",
+   "code": "REL 361",
+   "found": true,
+   "courseId": "011528",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011528&term=1267",
+   "title": "Religion And Violent Conflicts: From Torture To Genocide",
+   "units": "3",
+   "sections": [],
+   "noSectionsOffered": true,
+   "requisiteText": "Prerequisite: (Sophomore Status or higher); or International Exchange Student Group",
+   "attributes": "LS: Global Diversity GS: Global Diversity GS: Social & Political Worlds GS: Social & Political Worlds + Global LS: Social & Political Worlds + Global LS: Social and Political Worlds",
+   "descriptionRequisiteNotes": []
+  },
+  "SOC 315": {
+   "scope": "degree",
+   "code": "SOC 315",
+   "found": true,
+   "courseId": "007792",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=007792&term=1267",
+   "title": "American Indians, Native Nations And U. S. Society",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Any 100- or 200-level Sociology (SOC) course; or any 100- or 200-level Applied Indigenous Studies (AIS) course; or International Exchange Student Group",
+   "attributes": "LS: U.S. Ethnic Diversity GS: Indigenous Peoples GS: Social & Political Worlds GS: Social & Political Worlds + Indigenous LS: Cultural Understanding LS: Cultural Understanding + US Ethnic",
+   "descriptionRequisiteNotes": []
+  },
+  "SOC 316": {
+   "scope": "degree",
+   "code": "SOC 316",
+   "found": true,
+   "courseId": "007793",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=007793&term=1267",
+   "title": "Sociology Of Sexuality",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: (Any 100- or 200-level Sociology (SOC) or Women's and Gender Studies (WGS) course); or International Exchange Student Group",
+   "attributes": "GS: Social & Political Worlds LS: Social and Political Worlds",
+   "descriptionRequisiteNotes": []
+  },
+  "SOC 318": {
+   "scope": "degree",
+   "code": "SOC 318",
+   "found": true,
+   "courseId": "007795",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=007795&term=1267",
+   "title": "Sociology Of Health And Illness",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Social & Political Worlds LS: Social and Political Worlds",
+   "descriptionRequisiteNotes": []
+  },
+  "SOC 320": {
+   "scope": "degree",
+   "code": "SOC 320",
+   "found": true,
+   "courseId": "007798",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=007798&term=1267",
+   "title": "Social Psychology",
+   "units": "3",
+   "sections": [],
+   "noSectionsOffered": true,
+   "requisiteText": "Prerequisite: (Any 100- or 200-level Sociology (SOC) course); or International Exchange Student Group",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "SOC 333": {
+   "scope": "degree",
+   "code": "SOC 333",
+   "found": true,
+   "courseId": "009456",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=009456&term=1267",
+   "title": "Environment And Society",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Science Lit - Social Sciences LS: Science and Applied Science",
+   "descriptionRequisiteNotes": []
+  },
+  "SOC 360": {
+   "scope": "degree",
+   "code": "SOC 360",
+   "found": true,
+   "courseId": "007816",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=007816&term=1267",
+   "title": "Sociocultural Aging",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Social & Political Worlds LS: Cultural Understanding",
+   "descriptionRequisiteNotes": []
+  },
+  "SOC 415": {
+   "scope": "degree",
+   "code": "SOC 415",
+   "found": true,
+   "courseId": "010192",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010192&term=1267",
+   "title": "Sociology Of Globalization",
+   "units": "3",
+   "sections": [],
+   "noSectionsOffered": true,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "SOC 417": {
+   "scope": "degree",
+   "code": "SOC 417",
+   "found": true,
+   "courseId": "007834",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=007834&term=1267",
+   "title": "Sociology Of Childhood",
+   "units": "3",
+   "sections": [],
+   "noSectionsOffered": true,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "STA 270": {
+   "scope": "degree",
+   "code": "STA 270",
+   "found": true,
+   "courseId": "008088",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=008088&term=1267",
+   "title": "Applied Statistics",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: NOT for Mathematics majors. ((MAT 100 with a grade of P taken Fall 2013 or later) or (MAT 102X or MAT 108 or MAT 110 or MAT 114 or higher w/ grade of C or better) or (Math Placement Test Results (MTHPLACE 40+; ALEKS 40+; PLACE 46+)).",
+   "attributes": "GS: Foundation Requirement GS: Science Lit - Natural Sciences LS: Foundation Requirement LS: Science and Applied Science",
+   "descriptionRequisiteNotes": []
+  },
+  "STA 371": {
+   "scope": "degree",
+   "code": "STA 371",
+   "found": true,
+   "courseId": "008089",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=008089&term=1267",
+   "title": "Intermediate Statistics",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: STA 270 or STA 275 with a grade of C or better",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "SUS 320": {
+   "scope": "degree",
+   "code": "SUS 320",
+   "found": true,
+   "courseId": "011397",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011397&term=1267",
+   "title": "Community Engagement From Local To Global",
+   "units": "3",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "LS: Global Diversity GS: Global Diversity GS: Social & Political Worlds GS: Social & Political Worlds + Global LS: Cultural Understanding LS: Cultural Understanding + Global",
+   "descriptionRequisiteNotes": []
+  },
+  "SUS 330": {
+   "scope": "degree",
+   "code": "SUS 330",
+   "found": true,
+   "courseId": "011398",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011398&term=1267",
+   "title": "Community Engagement In American Democracy",
+   "units": "3",
+   "sections": [
+    "Fall 2026"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: American Institutions LS: Social and Political Worlds",
+   "descriptionRequisiteNotes": []
+  },
+  "SUS 485": {
+   "scope": "degree",
+   "code": "SUS 485",
+   "found": true,
+   "courseId": "012027",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=012027&term=1267",
+   "title": "Undergraduate Research",
+   "units": "1-6",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "SW 401": {
+   "scope": "degree",
+   "code": "SW 401",
+   "found": true,
+   "courseId": "008133",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=008133&term=1267",
+   "title": "Crisis Intervention Methods",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Sophomore Status or higher",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "WGS 250": {
+   "scope": "degree",
+   "code": "WGS 250",
+   "found": true,
+   "courseId": "011115",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=011115&term=1267",
+   "title": "Introduction To Queer Studies",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "LS: U.S. Ethnic Diversity GS: U.S. Ethnic Diversity GS: Social & Political Worlds GS: Social & Political Worlds + US Ethnic LS: Social & Political Worlds + US Ethnic LS: Social and Political Worlds",
+   "descriptionRequisiteNotes": []
+  },
+  "WGS 260": {
+   "scope": "degree",
+   "code": "WGS 260",
+   "found": true,
+   "courseId": "009761",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=009761&term=1267",
+   "title": "Introduction To Transnational Feminisms",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "LS: Global Diversity GS: Global Diversity GS: Social & Political Worlds GS: Social & Political Worlds + Global LS: Social & Political Worlds + Global LS: Social and Political Worlds",
+   "descriptionRequisiteNotes": []
+  },
+  "WGS 301": {
+   "scope": "degree",
+   "code": "WGS 301",
+   "found": true,
+   "courseId": "008596",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=008596&term=1267",
+   "title": "Gender, Health And Healing",
+   "units": "3",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Social & Political Worlds LS: Social and Political Worlds",
+   "descriptionRequisiteNotes": []
+  },
+  "WGS 325": {
+   "scope": "degree",
+   "code": "WGS 325",
+   "found": true,
+   "courseId": "010226",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010226&term=1267",
+   "title": "\"Sister Nation\": Indigenous Women In The U. S.",
+   "units": "3",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "LS: U.S. Ethnic Diversity GS: U.S. Ethnic Diversity GS: Social & Political Worlds GS: Social & Political Worlds + US Ethnic LS: Social & Political Worlds + US Ethnic LS: Social and Political Worlds",
+   "descriptionRequisiteNotes": []
+  },
+  "WGS 340": {
+   "scope": "degree",
+   "code": "WGS 340",
+   "found": true,
+   "courseId": "010815",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010815&term=1267",
+   "title": "Gender And Violence",
+   "units": "3",
+   "sections": [
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "FW 343": {
+   "scope": "supporting",
+   "code": "FW 343",
+   "found": true,
+   "courseId": "010867",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010867&term=1267",
+   "title": "Facilitating Active Living",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: PSY 101, HS 200, NTS 135 with grades of C or better in each",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "CHM 151L": {
+   "scope": "supporting",
+   "code": "CHM 151L",
+   "found": true,
+   "courseId": "001282",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=001282&term=1267",
+   "title": "General Chemistry I Lab",
+   "units": "1",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Pre- or Corequisite: CHM 151",
+   "attributes": "GS: Methods - Natural Sciences LS: Lab Science",
+   "descriptionRequisiteNotes": []
+  },
+  "CHM 152": {
+   "scope": "supporting",
+   "code": "CHM 152",
+   "found": true,
+   "courseId": "001284",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=001284&term=1267",
+   "title": "General Chemistry II",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Winter 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: CHM 151 with a grade of C or better",
+   "attributes": "GS: Science Lit - Natural Sciences LS: Science and Applied Science",
+   "descriptionRequisiteNotes": [
+    "Recommended: CHM 152L."
+   ]
+  },
+  "MAT 100": {
+   "scope": "supporting",
+   "code": "MAT 100",
+   "found": true,
+   "courseId": "010913",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010913&term=1267",
+   "title": "Mathematics Pathway",
+   "units": "2",
+   "sections": [
+    "Fall 2026",
+    "Winter 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: Mathematics Placement score less than 30",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "MAT 108": {
+   "scope": "supporting",
+   "code": "MAT 108",
+   "found": true,
+   "courseId": "009721",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=009721&term=1267",
+   "title": "Algebra For Precalculus",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Winter 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: (MAT 100 with a grade of P taken Fall 2013 or later) or (MAT 102X with a grade of C or better) or Math Placement Test Results (MTHPLACE 30+; ALEKS 30+; PLACE 43+)",
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "MAT 110": {
+   "scope": "supporting",
+   "code": "MAT 110",
+   "found": true,
+   "courseId": "005199",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=005199&term=1267",
+   "title": "College Algebra",
+   "units": "3",
+   "sections": [],
+   "noSectionsOffered": true,
+   "requisiteText": "Prerequisite: MAT 102X with a grade of C or better or Math Placement Test Results (ALEKS/MATHA 40+; MATHC 40+; PLACE 46+) or International Exchange Student Group",
+   "attributes": "GS: Foundation Requirement LS: Foundation Requirement",
+   "descriptionRequisiteNotes": []
+  },
+  "MAT 114": {
+   "scope": "supporting",
+   "code": "MAT 114",
+   "found": true,
+   "courseId": "005202",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=005202&term=1267",
+   "title": "Quantitative Reasoning",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Winter 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: (MAT 100 with a grade of P taken Fall 2013 or later) or (MAT 102X with a grade of C or better) or Math Placement Test Results (MTHPLACE 30+; ALEKS 30+; PLACE 43+) or International Exchange Student Group",
+   "attributes": "GS: Foundation Requirement LS: Foundation Requirement",
+   "descriptionRequisiteNotes": []
+  },
+  "HA 100": {
+   "scope": "supporting",
+   "code": "HA 100",
+   "found": true,
+   "courseId": "003877",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=003877&term=1267",
+   "title": "Introduction To The Hospitality Industry",
+   "units": "2",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "PRM 220": {
+   "scope": "supporting",
+   "code": "PRM 220",
+   "found": true,
+   "courseId": "006978",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=006978&term=1267",
+   "title": "Introduction To Parks And Recreation",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": null,
+   "descriptionRequisiteNotes": []
+  },
+  "PRM 350": {
+   "scope": "supporting",
+   "code": "PRM 350",
+   "found": true,
+   "courseId": "010341",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010341&term=1267",
+   "title": "Diversity In Recreation",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": null,
+   "attributes": "GS: Social & Political Worlds LS: Cultural Understanding",
+   "descriptionRequisiteNotes": []
+  },
+  "STA 275": {
+   "scope": "supporting",
+   "code": "STA 275",
+   "found": true,
+   "courseId": "010056",
+   "url": "https://catalog.nau.edu/Courses/course?courseId=010056&term=1267",
+   "title": "Statistical Analysis",
+   "units": "3",
+   "sections": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "noSectionsOffered": false,
+   "requisiteText": "Prerequisite: MAT 131 or MAT 136 with grade of C or better. Not open to students who have taken STA 270",
+   "attributes": "GS: Foundation Requirement LS: Foundation Requirement",
+   "descriptionRequisiteNotes": []
+  }
+ }
+}

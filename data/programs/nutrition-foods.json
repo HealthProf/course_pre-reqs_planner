@@ -1,0 +1,69 @@
+{
+  "id": "HSNUFBS",
+  "name": "Health Sciences - Nutrition and Foods, Bachelor of Science",
+  "shortName": "Nutrition and Foods BS",
+  "catalogYear": "2026-2027",
+  "catalogUrl": "https://catalog.nau.edu/Catalog/details?plan=HSNUFBS&catalogYear=2627",
+  "progressionPlanUrl": "https://catalog.nau.edu/ProgressionPlans/view.jsp?inst=NAU00&cat=2627&type=4YR&plan=HSNUFBS&sub=%20",
+  "totalUnits": 120,
+  "majorUnitsText": "83-84",
+  "gradeRule": "Grade of C or better in each major course.",
+  "requirements": [
+    {
+      "id": "hs-core",
+      "type": "all",
+      "title": "Health Sciences Coursework",
+      "courses": ["BIO 181", "BIO 181L", "BIO 201", "BIO 201L", "BIO 202", "BIO 202L", "BIO 205", "BIO 205L", "CHM 130", "HS 200"]
+    },
+    {
+      "id": "chem",
+      "type": "chooseOne",
+      "title": "Organic Chemistry (3-4 units): select one",
+      "options": [
+        { "id": "chm230", "label": "CHM 230 (3 units)", "requirements": [{ "id": "chem-230", "type": "all", "title": "CHM 230", "courses": ["CHM 230"] }] },
+        { "id": "chm235", "label": "CHM 235 (4 units)", "note": "CHM 235 requires CHM 152, which requires CHM 151.", "requirements": [{ "id": "chem-235", "type": "all", "title": "CHM 235", "courses": ["CHM 235"] }] }
+      ]
+    },
+    {
+      "id": "stats",
+      "type": "chooseOne",
+      "title": "Statistics (3 units): select one",
+      "note": "PSY 230 requires PSY 101, which is not part of this major.",
+      "options": [
+        { "id": "psy230", "label": "PSY 230", "requirements": [{ "id": "stats-psy", "type": "all", "title": "PSY 230", "courses": ["PSY 230"] }] },
+        { "id": "sta270", "label": "STA 270", "requirements": [{ "id": "stats-sta", "type": "all", "title": "STA 270", "courses": ["STA 270"] }] }
+      ]
+    },
+    {
+      "id": "nts-core",
+      "type": "all",
+      "title": "Nutrition and Food Coursework (39 units)",
+      "courses": ["NTS 135", "NTS 159", "NTS 250", "NTS 335", "NTS 356", "NTS 407", "NTS 415", "NTS 355", "NTS 459", "HA 240", "HA 243", "NTS 325W", "NTS 456C"]
+    },
+    {
+      "id": "option",
+      "type": "chooseOne",
+      "title": "Program or Coursework Option (15 units): select one",
+      "options": [
+        {
+          "id": "dpd",
+          "label": "Dietetics: Didactic Program in Dietetics (DPD) Option",
+          "requirements": [{ "id": "option-dpd", "type": "all", "title": "DPD Option courses", "courses": ["NTS 417", "NTS 425", "NTS 435", "NTS 445", "CHM 360"] }]
+        },
+        {
+          "id": "general",
+          "label": "General Coursework Option",
+          "note": "15 units of coursework that reinforces your nutrition and foods program of study, selected in consultation with your advisor. Up to 9 units may be NTS 408.",
+          "requirements": [{ "id": "option-general", "type": "chooseUnits", "title": "General coursework chosen with your advisor (15 units)", "units": 15, "from": ["NTS 408"], "maxUnits": { "NTS 408": 9 }, "allowAdvisorCourses": true, "placeholderLabel": "Advisor-approved nutrition coursework" }]
+        }
+      ]
+    }
+  ],
+  "electiveLists": {},
+  "planSlots": { "Dietetics or General Track Elective": ["option"] },
+  "planAliases": {},
+  "notes": [
+    "The progression plan notes that STA 270 is highly encouraged as the Math Foundation course.",
+    "Up to 9 units of major prefix courses may also count toward General Studies requirements."
+  ]
+}

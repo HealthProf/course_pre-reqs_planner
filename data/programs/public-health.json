@@ -1,0 +1,84 @@
+{
+  "id": "HPBSX",
+  "name": "Public Health, Bachelor of Science",
+  "shortName": "Public Health BS",
+  "catalogYear": "2026-2027",
+  "catalogUrl": "https://catalog.nau.edu/Catalog/details?plan=HPBSX&catalogYear=2627",
+  "progressionPlanUrl": "https://catalog.nau.edu/ProgressionPlans/view.jsp?inst=NAU00&cat=2627&type=4YR&plan=HPBSX&sub=%20",
+  "totalUnits": 120,
+  "majorUnitsText": "71-80",
+  "gradeRule": "Grade of C or better in each major course and a major GPA of at least 2.5.",
+  "requirements": [
+    {
+      "id": "hs-core",
+      "type": "all",
+      "title": "Health Sciences Coursework (16 units)",
+      "courses": ["BIO 181", "BIO 201", "BIO 201L", "HS 200", "HS 390W", "NTS 135"]
+    },
+    {
+      "id": "ph-core",
+      "type": "all",
+      "title": "Public Health Coursework",
+      "courses": ["BIO 202", "BIO 202L", "HS 205", "HS 250", "HS 300", "HS 305", "HS 306", "HS 311", "HS 313", "HS 317", "HS 404", "HS 410", "HS 417", "HS 403C"]
+    },
+    {
+      "id": "stats",
+      "type": "chooseOne",
+      "title": "Statistics (3-6 units): select one",
+      "note": "Students completing the Occupational Therapy Track must take PSY 101 and PSY 230. Students completing the Internship or Coursework Track would benefit from taking STA 270.",
+      "options": [
+        { "id": "psy", "label": "PSY 101 and PSY 230 (6 units)", "requirements": [{ "id": "stats-psy", "type": "all", "title": "PSY 101 and PSY 230", "courses": ["PSY 101", "PSY 230"] }] },
+        { "id": "sta", "label": "STA 270 (3 units)", "requirements": [{ "id": "stats-sta", "type": "all", "title": "STA 270", "courses": ["STA 270"] }] }
+      ]
+    },
+    {
+      "id": "track",
+      "type": "chooseOne",
+      "title": "Track Requirement (12-18 units): select one",
+      "options": [
+        {
+          "id": "ot",
+          "label": "Occupational Therapy Track (18 units)",
+          "requires": { "stats": "psy" },
+          "note": "Prepares you for the prerequisites of NAU's Doctorate of Occupational Therapy (OTD). PSY 101 and PSY 230 count toward both this track and the statistics requirement.",
+          "requirements": [{ "id": "track-ot", "type": "all", "title": "Occupational Therapy Track courses", "courses": ["PSY 101", "PSY 215", "PSY 230", "PSY 240", "PSY 290", "SOC 318"] }]
+        },
+        {
+          "id": "internship",
+          "label": "Internship Track (12 units)",
+          "note": "Includes a 6-unit internship at a public health agency.",
+          "requirements": [
+            { "id": "track-int-hs408", "type": "all", "title": "Internship: HS 408 (6 units)", "courses": ["HS 408"], "unitsOverride": { "HS 408": 6 } },
+            { "id": "track-int-settings", "type": "chooseUnits", "title": "Public Health Elective: Settings and Populations of Interest (3 units)", "units": 3, "fromLists": ["settings"], "placeholderLabel": "Settings and Populations elective" },
+            { "id": "track-int-any", "type": "chooseUnits", "title": "Public Health Elective: any topic (3 units)", "units": 3, "fromLists": ["settings", "climate", "global", "physical-mental", "leadership"], "allowAdvisorCourses": true, "placeholderLabel": "Public Health elective (any topic)" }
+          ]
+        },
+        {
+          "id": "coursework",
+          "label": "Coursework Track (12 units)",
+          "note": "Completing a minor satisfies the Coursework Track requirements.",
+          "requirements": [
+            { "id": "track-cw-settings", "type": "chooseUnits", "title": "Public Health Elective: Settings and Populations of Interest (3 units)", "units": 3, "fromLists": ["settings"], "placeholderLabel": "Settings and Populations elective" },
+            { "id": "track-cw-any", "type": "chooseUnits", "title": "Public Health Electives: any topic (9 units)", "units": 9, "fromLists": ["settings", "climate", "global", "physical-mental", "leadership"], "allowAdvisorCourses": true, "placeholderLabel": "Public Health elective (any topic)" }
+          ]
+        }
+      ]
+    }
+  ],
+  "electiveLists": {
+    "settings": { "title": "Settings and Populations of Interest", "courses": ["AIS 450", "CCJ 310", "DIS 201", "DIS 309", "JUS 414", "PRM 358", "PSY 240", "SOC 315", "SOC 360", "SOC 417", "SUS 485", "SW 401", "WGS 250", "WGS 301", "WGS 325", "WGS 340"] },
+    "climate": { "title": "Climate Change and Sustainable Communities", "courses": ["AHB 375", "EMGT 302", "EMGT 340", "EMGT 410", "EMGT 440", "ENV 181", "ENV 415", "GSP 414", "GSP 415", "POS 344", "SOC 333", "SUS 330"] },
+    "global": { "title": "Global Health and Human Rights", "courses": ["AHB 350", "ANT 230", "ANT 280", "ANT 480", "CCJ 395", "DIS 410", "GSP 470", "JUS 338", "REL 361", "SOC 415", "SUS 320", "WGS 260"] },
+    "physical-mental": { "title": "Physical and Mental Health", "courses": ["FW 405", "FW 306", "NTS 355", "NTS 415", "PE 210", "PE 315", "PRM 216", "SOC 316", "SOC 318", "SOC 320"] },
+    "leadership": { "title": "Leadership and Professional Development", "courses": ["CST 323", "CST 475", "CST 477", "LEA 303", "PADM 301", "PADM 410", "PHI 331", "PHI 332", "STA 371"] }
+  },
+  "planSlots": { "Health Science Track Elective": ["track"] },
+  "planAliases": {},
+  "notes": [
+    "Additional Public Health electives may be chosen in consultation with your advisor; this tool lists only the named elective courses.",
+    "The catalog notes that DIS 410, SOC 315, SOC 316, SOC 320 and SOC 415 have additional prerequisites.",
+    "Students in this plan may not also pursue the Community Health minor.",
+    "The progression plan notes that STA 270 is highly encouraged as the Math Foundation course.",
+    "Up to 9 units of major prefix courses may also count toward General Studies requirements."
+  ]
+}

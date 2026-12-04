@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course Path Planner (Unofficial)</title>
+  <meta name="description" content="An unofficial, student-built planning aid for four Health Sciences bachelor's degrees at NAU. Not affiliated with Northern Arizona University. Confirm every plan with your academic advisor.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f766e'/%3E%3Cpath d='M8 23h5v-5h5v-5h5' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="banner" role="note">
+    <p><strong>Unofficial tool.</strong> Not affiliated with or endorsed by Northern Arizona University. Confirm every plan with your academic advisor. <button type="button" class="link" data-action="about">About this tool</button></p>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <h1 class="app-name">Course Path Planner <span class="tag">Unofficial</span></h1>
+      <p class="tagline">See the courses left in your degree, their prerequisites, and one way to order them.</p>
+      <nav aria-label="Steps">
+        <ol class="steps">
+          <li><button type="button" data-action="go" data-step="1" aria-current="step"><span class="step-num" aria-hidden="true">1</span> Program</button></li>
+          <li><button type="button" data-action="go" data-step="2"><span class="step-num" aria-hidden="true">2</span> Courses taken</button></li>
+          <li><button type="button" data-action="go" data-step="3"><span class="step-num" aria-hidden="true">3</span> What you need</button></li>
+          <li><button type="button" data-action="go" data-step="4"><span class="step-num" aria-hidden="true">4</span> Semester plan</button></li>
+        </ol>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="wrap" tabindex="-1">
+    <p class="loading">Loading course data…</p>
+    <noscript>
+      <div class="callout callout-error">
+        <p>This planner needs JavaScript. It runs entirely in your browser and does not send your information anywhere.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <div id="print-view" class="print-only"></div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Course Path Planner (Unofficial)</strong> is a student-built tool. It is not affiliated with, endorsed by, or maintained by Northern Arizona University. The university's name is used only to describe the courses the tool covers.</p>
+      <p>Course information was compiled from the public NAU Academic Catalog (2026-2027) on <span id="data-date">December 4, 2026</span> and may be incomplete or out of date. Course titles and requisite wording are quoted from the catalog for reference. Always confirm your plan with your academic advisor and your official degree audit.</p>
+      <p>Code: Apache License 2.0. Data and written content: CC BY 4.0. Copyright HealthProf and contributors. <a href="https://github.com/HealthProf/course_pre-reqs_planner">Source code and licenses</a> · <a href="https://github.com/HealthProf/course_pre-reqs_planner/issues">Report a data error</a></p>
+    </div>
+  </footer>
+
+  <dialog id="disclaimer" aria-labelledby="disclaimer-title" aria-describedby="disclaimer-body">
+    <h2 id="disclaimer-title">Before you start</h2>
+    <div id="disclaimer-body"></div>
+    <div class="button-row">
+      <button type="button" id="disclaimer-ack" class="primary">I understand</button>
+    </div>
+  </dialog>
+
+  <div id="live" class="sr-only" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "dataVersion": "2026-12-04",
+  "catalogYear": "2026-2027",
+  "catalogTermCode": "1267",
+  "compiled": "2026-12-04",
+  "programs": [
+    { "id": "HPBSX", "file": "programs/public-health.json" },
+    { "id": "HSNUFBS", "file": "programs/nutrition-foods.json" },
+    { "id": "HSFITWBS", "file": "programs/fitness-wellness.json" },
+    { "id": "HSAHBS", "file": "programs/allied-health.json" }
+  ],
+  "classStanding": {
+    "sophomore": 30,
+    "junior": 60,
+    "senior": 90,
+    "basis": "Units of credit earned by the close of the preceding term (freshman 0-29, sophomore 30-59, junior 60-89, senior 90+).",
+    "source": "NAU Registrar, \"Course Numbering and Prefixes\" (September 2024 version), https://legacy.nau.edu/wp-content/uploads/sites/26/Course-Numbering-and-Prefixes_SEP_2024.docx",
+    "verification": "The December 2025 version of that document could not be checked. Confirm with the Registrar if this matters for your plan."
+  },
+  "offeringHeuristic": "Seasons a course is offered are taken from the 'Sections offered' list on each course page for Fall 2026 through Summer 2027 only. Schedules change every year, so the planner treats them as an estimate.",
+  "sources": [
+    { "label": "NAU Academic Catalog 2026-2027: degree requirement pages", "url": "https://catalog.nau.edu/Catalog/details?plan=HPBSX&catalogYear=2627" },
+    { "label": "NAU Academic Catalog: course pages (Fall 2026 term view)", "url": "https://catalog.nau.edu/Courses/" },
+    { "label": "NAU 2026-2027 Progression Plans (Classic four-year plans)", "url": "https://catalog.nau.edu/ProgressionPlans/index.jsp?inst=NAU00&cat=2627" }
+  ]
+}

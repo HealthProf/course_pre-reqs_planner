@@ -1,0 +1,1406 @@
+{
+ "source": "https://catalog.nau.edu/ProgressionPlans",
+ "catalogYear": "2627",
+ "fetchedAt": "2026-12-04",
+ "plans": {
+  "HPBSX": {
+   "url": "https://catalog.nau.edu/ProgressionPlans/view.jsp?inst=NAU00&cat=2627&type=4YR&plan=HPBSX&sub=%20",
+   "terms": [
+    {
+     "year": 1,
+     "term": 1,
+     "season": "Fall",
+     "rows": [
+      {
+       "code": "BIO 181",
+       "label": "BIO 181 Unity Of Life I: Life Of The Cell",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": "This course may also meet a General Studies requirement: Scientific Literacy: Natural Science."
+      },
+      {
+       "code": null,
+       "label": "Foundation English",
+       "units": "4",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Studies: Scientific Literacy",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Complete two courses in General Studies: Scientific Literacy. One course in Natural Sciences and one course in Social Sciences. See academic catalog for details."
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 1,
+     "term": 2,
+     "season": "Spring",
+     "rows": [
+      {
+       "code": "BIO 201",
+       "label": "BIO 201 Human Anatomy/Physiology I",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "BIO 201L",
+       "label": "BIO 201L Human Anatomy/Physiology I Lab",
+       "units": "1",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "Foundation Math",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "STA 270 is highly encouraged as the Math Foundation"
+      },
+      {
+       "code": "PSY 101",
+       "label": "PSY 101 or STA 270",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": "Students completing the Occupational Therapy Track must take PSY 101 and PSY 230. Students completing the Internship or Coursework Track would benefit from taking STA 270 to fulfill the Public Health Major."
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      }
+     ]
+    },
+    {
+     "year": 2,
+     "term": 1,
+     "season": "Fall",
+     "rows": [
+      {
+       "code": "BIO 202",
+       "label": "BIO 202 Human Anatomy/Physiology II",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "BIO 202L",
+       "label": "BIO 202L Human Anatomy/Physiology II Lab",
+       "units": "1",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "HS 200",
+       "label": "HS 200 Healthy Lifestyles",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "HS 205",
+       "label": "HS 205 Foundations Of Public Health",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "NTS 135",
+       "label": "NTS 135 Human Nutrition",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      }
+     ]
+    },
+    {
+     "year": 2,
+     "term": 2,
+     "season": "Spring",
+     "rows": [
+      {
+       "code": "HS 250",
+       "label": "HS 250 Prevention Concepts For Risky Health Behaviors",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "HS 313",
+       "label": "HS 313 Environmental Health",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "PSY 230",
+       "label": "PSY 230 Introduction To Statistics In Psychology",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": "Students completing the Occupational Therapy Track must take PSY 101 and PSY 230. If completing STA 270 instead, this course is not required and may be removed. See your advisor for details."
+      },
+      {
+       "code": null,
+       "label": "General Studies: Scientific Methods Lecture",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Studies: Scientific Methods Lab",
+       "units": "1",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 3,
+     "term": 1,
+     "season": "Fall",
+     "rows": [
+      {
+       "code": "HS 311",
+       "label": "HS 311 Public Health Program Evaluation",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "HS 305",
+       "label": "HS 305 Theories Of Health Behaviors",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "HS 300",
+       "label": "HS 300 Human Diseases",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "HS 306",
+       "label": "HS 306 Methods For Community Health Promotion",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "2",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 3,
+     "term": 2,
+     "season": "Spring",
+     "rows": [
+      {
+       "code": "HS 317",
+       "label": "HS 317 Maternal, Child, And Sexual Health",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "HS 390W",
+       "label": "HS 390W Current Health Issues",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "HS 410",
+       "label": "HS 410 Organization and Administration of Health Services",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 4,
+     "term": 1,
+     "season": "Fall",
+     "rows": [
+      {
+       "code": "HS 403C",
+       "label": "HS 403C Planning, Implementing And Evaluating Health Promotion Programs",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "HS 404",
+       "label": "HS 404 Principles Of Epidemiology",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "HS 417",
+       "label": "HS 417 Future Directions in Public Health",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "Health Science Track Elective",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 4,
+     "term": 2,
+     "season": "Spring",
+     "rows": [
+      {
+       "code": null,
+       "label": "Health Science Track Elective",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "Health Science Track Elective",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "Health Science Track Elective",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    }
+   ]
+  },
+  "HSNUFBS": {
+   "url": "https://catalog.nau.edu/ProgressionPlans/view.jsp?inst=NAU00&cat=2627&type=4YR&plan=HSNUFBS&sub=%20",
+   "terms": [
+    {
+     "year": 1,
+     "term": 1,
+     "season": "Fall",
+     "rows": [
+      {
+       "code": "HS 200",
+       "label": "HS 200 Healthy Lifestyles",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": "This course may also meet a General Studies requirement: Social & Political Worlds."
+      },
+      {
+       "code": "BIO 181",
+       "label": "BIO 181 Unity Of Life I: Life Of The Cell",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": "This course may also meet a General Studies requirement: Scientific Literacy: Natural Science"
+      },
+      {
+       "code": "BIO 181L",
+       "label": "BIO 181L Unity Of Life I Laboratory",
+       "units": "1",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": "This course may also meet a General Studies requirement: Scientific Method"
+      },
+      {
+       "code": null,
+       "label": "Foundation Mathematics",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "STA 270 is highly encouraged as the Math Foundation"
+      },
+      {
+       "code": null,
+       "label": "General Studies: Scientific Literacy",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Complete two courses in General Studies: Scientific Literacy. One course in Natural Sciences and one course in Social Sciences. See academic catalog for details."
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      }
+     ]
+    },
+    {
+     "year": 1,
+     "term": 2,
+     "season": "Spring",
+     "rows": [
+      {
+       "code": "NTS 135",
+       "label": "NTS 135 Human Nutrition",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": "This course may also meet a General Studies requirement: Scientific Literacy: Natural Science"
+      },
+      {
+       "code": "BIO 201",
+       "label": "BIO 201 Human Anatomy/Physiology I",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "BIO 201L",
+       "label": "BIO 201L Human Anatomy/Physiology I Lab",
+       "units": "1",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "NTS 159",
+       "label": "NTS 159 Nutrition Careers And Healthcare Systems",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "Foundation English",
+       "units": "4",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      }
+     ]
+    },
+    {
+     "year": 2,
+     "term": 1,
+     "season": "Fall",
+     "rows": [
+      {
+       "code": "BIO 202",
+       "label": "BIO 202 Human Anatomy/Physiology II",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "BIO 202L",
+       "label": "BIO 202L Human Anatomy/Physiology II Lab",
+       "units": "1",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "CHM 130",
+       "label": "CHM 130 Fundamental Chemistry",
+       "units": "4",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 2,
+     "term": 2,
+     "season": "Spring",
+     "rows": [
+      {
+       "code": "NTS 250",
+       "label": "NTS 250 Food Is Medicine",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "HA 240",
+       "label": "HA 240 Restaurant Operations And Management",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "PSY 230",
+       "label": "PSY 230 or STA 270",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": "Each course has different pre-req, please see catalog for pre-reqs."
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 3,
+     "term": 1,
+     "season": "Fall",
+     "rows": [
+      {
+       "code": "NTS 325W",
+       "label": "NTS 325W Nutrition Research And Communication",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "NTS 356",
+       "label": "NTS 356 Nutrition And Metabolism",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "NTS 415",
+       "label": "NTS 415 Nutrition Across The Life Cycle",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "HA 243",
+       "label": "HA 243 Foundations In Kitchen Operations",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "BIO 205",
+       "label": "BIO 205 Microbiology",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "BIO 205L",
+       "label": "BIO 205L Microbiology Lab",
+       "units": "1",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 3,
+     "term": 2,
+     "season": "Spring",
+     "rows": [
+      {
+       "code": "NTS 335",
+       "label": "NTS 335 Culinary Arts And Food Science For Health",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "NTS 355",
+       "label": "NTS 355 Nutrition Education And Counseling",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "CHM 230",
+       "label": "CHM 230 or CHM 235",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "Dietetics or General Track Elective",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      }
+     ]
+    },
+    {
+     "year": 4,
+     "term": 1,
+     "season": "Fall",
+     "rows": [
+      {
+       "code": "NTS 407",
+       "label": "NTS 407 Medical Nutrition Therapy I",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "NTS 459",
+       "label": "NTS 459 Current Trends In Nutrition, Foods, And Dietetics",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "Dietetics or General Track Elective",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "NA"
+      }
+     ]
+    },
+    {
+     "year": 4,
+     "term": 2,
+     "season": "Spring",
+     "rows": [
+      {
+       "code": "NTS 456C",
+       "label": "NTS 456C Nutrition For Community Wellness",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "Dietetics or General Track Elective",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "Dietetics or General Track Elective",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "Dietetics or General Track Elective",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    }
+   ]
+  },
+  "HSFITWBS": {
+   "url": "https://catalog.nau.edu/ProgressionPlans/view.jsp?inst=NAU00&cat=2627&type=4YR&plan=HSFITWBS&sub=%20",
+   "terms": [
+    {
+     "year": 1,
+     "term": 1,
+     "season": "Fall",
+     "rows": [
+      {
+       "code": "BIO 181",
+       "label": "BIO 181 Unity Of Life I: Life Of The Cell",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "HS 200",
+       "label": "HS 200 Healthy Lifestyles",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": "This course may also meet a General Studies requirement: Social and Political Worlds."
+      },
+      {
+       "code": "PSY 101",
+       "label": "PSY 101 Introduction To Psychology",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": "This course may also meet a General Studies requirement: Scientific Literacy: Social Science."
+      },
+      {
+       "code": null,
+       "label": "Foundation Math",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 1,
+     "term": 2,
+     "season": "Spring",
+     "rows": [
+      {
+       "code": "BIO 192",
+       "label": "BIO 192 Introduction To Human Movement",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "CHM 151",
+       "label": "CHM 151 General Chemistry I",
+       "units": "4",
+       "gradeRequired": null,
+       "notes": "This course is a pre-requisite for upcoming required major course: BIO 338. This course may also meet a General Studies requirement: Scientific Literacy: Natural Science."
+      },
+      {
+       "code": "CHM 151L",
+       "label": "CHM 151L General Chemistry I Lab",
+       "units": "1",
+       "gradeRequired": null,
+       "notes": "This course is a pre-requisite for upcoming required major course: BIO 338. This course may also meet a General Studies requirement: Scientific Methods."
+      },
+      {
+       "code": null,
+       "label": "Foundation English",
+       "units": "4",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      }
+     ]
+    },
+    {
+     "year": 2,
+     "term": 1,
+     "season": "Fall",
+     "rows": [
+      {
+       "code": "BIO 201",
+       "label": "BIO 201 Human Anatomy/Physiology I",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "BIO 201L",
+       "label": "BIO 201L Human Anatomy/Physiology I Lab",
+       "units": "1",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "FW 275",
+       "label": "FW 275 Exercise Leadership",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 2,
+     "term": 2,
+     "season": "Spring",
+     "rows": [
+      {
+       "code": "BIO 202",
+       "label": "BIO 202 Human Anatomy/Physiology II",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "BIO 202L",
+       "label": "BIO 202L Human Anatomy/Physiology II Lab",
+       "units": "1",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "NTS 135",
+       "label": "NTS 135 Human Nutrition",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": "This course may also meet a General Studies requirement: Scientific Literacy: Natural Science."
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "1",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 3,
+     "term": 1,
+     "season": "Fall",
+     "rows": [
+      {
+       "code": null,
+       "label": "Health Sciences - Fitness Wellness Major Elective",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "FW 325",
+       "label": "FW 325 Applied Movement Analysis And Motor Learning",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "FW 360W",
+       "label": "FW 360W Exercise Considerations For Special Populations",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "FW 321",
+       "label": "FW 321 Stress Management",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 3,
+     "term": 2,
+     "season": "Spring",
+     "rows": [
+      {
+       "code": "BIO 338",
+       "label": "BIO 338 Physiology of Exercise",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "FW 330",
+       "label": "FW 330 Health Risk Appraisal And Fitness Assessment",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "FW 380",
+       "label": "FW 380 Strength and Conditioning Program Design",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 4,
+     "term": 1,
+     "season": "Fall",
+     "rows": [
+      {
+       "code": "FW 405",
+       "label": "FW 405 Worksite Health Promotion",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "FW 406",
+       "label": "FW 406 Health Coaching Skills",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "FW 420C",
+       "label": "FW 420C Exercise Program Design And Modification",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "NTS 425",
+       "label": "NTS 425 Nutrition for Sport Performance & Wellness",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 4,
+     "term": 2,
+     "season": "Spring",
+     "rows": [
+      {
+       "code": "FW 430",
+       "label": "FW 430 Professional Practice And Responsibilities",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "FW 408",
+       "label": "FW 408 Fieldwork Experience",
+       "units": "9",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": "Discuss course with instructor prior to enrolling."
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      }
+     ]
+    }
+   ]
+  },
+  "HSAHBS": {
+   "url": "https://catalog.nau.edu/ProgressionPlans/view.jsp?inst=NAU00&cat=2627&type=4YR&plan=HSAHBS&sub=%20",
+   "terms": [
+    {
+     "year": 1,
+     "term": 1,
+     "season": "Fall",
+     "rows": [
+      {
+       "code": null,
+       "label": "Foundation English",
+       "units": "4",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": "HS 390W (a required course for this degree) requires a \"C\" or better grade in the English Foundation course."
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      },
+      {
+       "code": "PSY 101",
+       "label": "PSY 101 Introduction To Psychology",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": "This course is not required, but is a pre-requisite to upcoming major coursework: FW 321 This course may also meet a General Studies requirement: Scientific Literacy: Social Science."
+      },
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 1,
+     "term": 2,
+     "season": "Spring",
+     "rows": [
+      {
+       "code": null,
+       "label": "Foundation Math",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      },
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 2,
+     "term": 1,
+     "season": "Fall",
+     "rows": [
+      {
+       "code": null,
+       "label": "General Studies: Scientific Methods Lecture",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Studies: Scientific Methods Lab",
+       "units": "1",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      },
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 2,
+     "term": 2,
+     "season": "Spring",
+     "rows": [
+      {
+       "code": null,
+       "label": "General Studies: Scientific Literacy",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Complete two courses in General Studies: Scientific Literacy. One course in Natural Sciences and one course in Social Sciences. See academic catalog for details."
+      },
+      {
+       "code": null,
+       "label": "General Studies and/or Inclusive Perspectives",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": "Courses in Inclusive Perspectives (US Ethnic, Global and Indigenous Peoples) are required. Double dipping General Studies and Inclusive Perspectives is encouraged. See academic catalog for details."
+      },
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 3,
+     "term": 1,
+     "season": "Fall",
+     "rows": [
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 3,
+     "term": 2,
+     "season": "Spring",
+     "rows": [
+      {
+       "code": "HS 200",
+       "label": "HS 200 Healthy Lifestyles",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": "This course is not required, but is a pre-requisite to upcoming major coursework: FW 321, HS 300, and HS 390W."
+      },
+      {
+       "code": null,
+       "label": "Additional HS or FW coursework at 300-level or higher",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "HS 320",
+       "label": "HS 320 Mind-Body Health",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 4,
+     "term": 1,
+     "season": "Fall",
+     "rows": [
+      {
+       "code": "HS 300",
+       "label": "HS 300 Human Diseases",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "HS 390W",
+       "label": "HS 390W Current Health Issues",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "FW 321",
+       "label": "FW 321 Stress Management",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "Additional HS or FW coursework at 300-level or higher",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "3",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    },
+    {
+     "year": 4,
+     "term": 2,
+     "season": "Spring",
+     "rows": [
+      {
+       "code": "HS 404",
+       "label": "HS 404 Principles Of Epidemiology",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "HS 410",
+       "label": "HS 410 Organization & Administration Of Health Services",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "Additional HS or FW coursework at 300-level or higher",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": "HS 460C",
+       "label": "HS 460C Leadership And Interprofessional Team Work For Health Professionals",
+       "units": "3",
+       "gradeRequired": "GRADE OF \"C\" OR BETTER",
+       "notes": null
+      },
+      {
+       "code": null,
+       "label": "General Elective Course/Licensure Coursework",
+       "units": "1",
+       "gradeRequired": null,
+       "notes": null
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
